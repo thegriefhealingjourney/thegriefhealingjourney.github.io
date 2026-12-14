@@ -1,3 +1,14 @@
 body{font-family:Georgia,"Times New Roman",serif;max-width:760px;margin:40px auto;padding:0 20px;color:#2b2522;line-height:1.65;background:#fbf8f3}
 h1{font-size:2em;margin-bottom:.2em}h2{font-size:1.2em;margin-top:1.6em}
 nav a{margin-right:16px;color:#7a4b2a}a{color:#7a4b2a}.muted{color:#6d625a;font-size:.95em}
+
+header.site{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+header.site img{width:72px;height:72px;border-radius:12px}
+header.site .t{font-size:1.35em;font-weight:bold}
+nav{margin:10px 0 28px;padding-bottom:12px;border-bottom:1px solid #e4dccf}
+.hero{text-align:center;margin:10px 0 30px}.hero img{width:180px;height:180px;border-radius:24px}
+.hero .tag{font-size:1.3em;font-style:italic;color:#5b4a3e;margin:.4em 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:20px 0}
+.card{background:#fff;border:1px solid #e4dccf;border-radius:10px;padding:14px 16px}.card h3{margin:.2em 0 .4em;font-size:1.05em}
+ul.links{list-style:none;padding:0}ul.links li{margin:8px 0}
+footer{margin-top:48px;padding-top:14px;border-top:1px solid #e4dccf;font-size:.9em;color:#6d625a}footer a{margin-right:14px}
